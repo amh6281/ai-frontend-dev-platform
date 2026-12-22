@@ -29,7 +29,7 @@ Determine all of the following.
 | Current branch name | Check from git |
 | Remote sync state | Check with `git status` |
 | Issue number | Extract the first `[A-Z]+-\d+` pattern from the branch name. If none, use the last segment. If neither is useful, use `NO-ISSUE` |
-| Jira URL | `https://jira.mailplug.co.kr/browse/<issue-number>` |
+| Jira URL | `https://<JIRA_HOST>/browse/<issue-number>` |
 | Commits since develop | Subjects and bodies of commits in the `origin/develop..HEAD` range |
 | Changed file list | Files and their status versus `origin/develop` |
 | Existing open PR | Whether an open PR exists with the current branch as head |

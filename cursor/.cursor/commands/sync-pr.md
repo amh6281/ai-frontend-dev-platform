@@ -29,7 +29,7 @@ allowed-tools: Bash(git *), Bash(gh *), Bash(jq *), Bash(sed *), Bash(awk *), Ba
 | 현재 브랜치명     | git에서 확인                                                                                |
 | 원격 동기화 상태  | git status로 확인                                                                           |
 | 이슈 번호         | 브랜치명에서 `[A-Z]+-\d+` 패턴을 우선 추출. 없으면 마지막 segment. 그것도 없으면 `NO-ISSUE` |
-| Jira URL          | `https://jira.mailplug.co.kr/browse/<이슈번호>`                                             |
+| Jira URL          | `https://<JIRA_HOST>/browse/<이슈번호>`                                                     |
 | develop 이후 커밋 | `origin/develop..HEAD` 범위의 커밋 subject와 body                                           |
 | 변경 파일 목록    | `origin/develop` 대비 변경된 파일과 상태                                                    |
 | 기존 열린 PR 여부 | 현재 브랜치를 head로 하는 open 상태 PR이 있는지 확인                                        |
